@@ -1,0 +1,9 @@
+ Script: tong_hop.txt
+# Tac gia: Khang
+# Ngay tao: 19/12/2026
+
+echo "Dang tao bao cao..."
+echo "=== BAO CAO DAT PHONG KARAOKE ===" > tong_hop.txt
+cat logs/inference.log | grep "WARNING" >> tong_hop.txt
+cat logs/inference.log | grep "ERROR" | wc -l >> tong_hop.txt
+echo "Hoan thanh!"
